@@ -10,7 +10,7 @@ I spend my days with containers, reverse proxies, monitoring, identity and netwo
 - 🐳 Running and operating **Docker Swarm** clusters
 - 📈 Building monitoring and alerting
 - 🔐 Managing identity and SSO
-- ⚙️ AAutomating infrastructure with **Ansible**, **Terraform**, Bash and PowerShell
+- ⚙️ Automating infrastructure with **Ansible**, **Terraform**, Bash and PowerShell
 - 🌱 Always learning: in **continuous training** to keep my skills up to date
 
 ### 🧰 Toolbox
